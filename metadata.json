@@ -1,0 +1,6 @@
+{
+  "name": "Meridian Health — Hospital Workforce & Payroll Management",
+  "description": "Complete hospital operations platform for managing clinical staff records, payroll processing, leave approvals, shift rosters, and medical credential compliance.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
